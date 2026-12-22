@@ -18,6 +18,9 @@ sense.
 
 ### Added
 
+- **contracts**: storage entry regression test for `contracts/verifier`,
+  checked against `contracts/verifier/storage-baseline.json`, plus a
+  storage schema table in `docs/architecture.md`.
 - **sdk**: optional `onProgress` progress callback on `generateProof`
   (`@zksoroban/sdk/browser`) and `verifyOnChain`, reporting the real
   `witness_start`/`witness_done`/`proof_start`/`proof_done` and
