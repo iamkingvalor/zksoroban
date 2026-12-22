@@ -18,6 +18,9 @@ sense.
 
 ### Added
 
+- **sdk**: `npm run build:browser` prints the gzipped browser bundle size
+  and fails above the budget set in `sdk/package.json` (500 KB). CI runs
+  the same check.
 - **sdk**: optional `onProgress` progress callback on `generateProof`
   (`@zksoroban/sdk/browser`) and `verifyOnChain`, reporting the real
   `witness_start`/`witness_done`/`proof_start`/`proof_done` and
