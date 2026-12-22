@@ -18,6 +18,8 @@ sense.
 
 ### Added
 
+- **infra**: SDK and verifier contract coverage uploaded to Codecov from
+  CI. `npm run test:unit -- --coverage` writes `sdk/coverage/lcov.info`.
 - **sdk**: optional `onProgress` progress callback on `generateProof`
   (`@zksoroban/sdk/browser`) and `verifyOnChain`, reporting the real
   `witness_start`/`witness_done`/`proof_start`/`proof_done` and

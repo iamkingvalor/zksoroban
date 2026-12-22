@@ -2,6 +2,7 @@
 
 [![ci](https://github.com/yusufadeagbo/zksoroban/actions/workflows/ci.yml/badge.svg)](https://github.com/yusufadeagbo/zksoroban/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/yusufadeagbo/zksoroban/actions/workflows/codeql.yml/badge.svg)](https://github.com/yusufadeagbo/zksoroban/actions/workflows/codeql.yml)
+[![codecov](https://codecov.io/gh/yusufadeagbo/zksoroban/branch/main/graph/badge.svg)](https://codecov.io/gh/yusufadeagbo/zksoroban)
 
 The first developer SDK and reference verifier contract for zero-knowledge proofs on Stellar, built on Protocol 25's native BN254 and Poseidon host functions.
 
